@@ -1,0 +1,226 @@
+body {
+    margin: 15px;
+    font-family: 'Arial', sans-serif;
+    background: #f9f9f9;
+    color: #222;
+    --borda-radius: 15px;
+}
+
+.Titulo {
+    background-image: url(imagens/Logo\ Principal.jpg);
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    color: white;
+    text-align: center;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.texto {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 15px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.texto {
+    position: relative;
+
+}
+
+.Titulo h1 {
+    font-size: 3em;
+    margin: 0;
+}
+
+.Titulo p {
+    font-size: 1.3em;
+    margin: 10px 0 20px;
+}
+
+.Explorador {
+    background: #FF6584;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    position: relative;
+    overflow: hidden;
+    display: inline-block;
+}
+
+.Explorador span {
+    position: relative;
+    z-index: 2;
+}
+
+.Explorador::after {
+    content: "";
+    position: absolute;
+    background: #6C63FF;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 0;
+    border-radius: 10px;
+    transition: width 0.3s;
+}
+
+.Explorador:hover::after {
+    width: 100%;
+}
+
+.links {
+    height: 10vh;
+    max-height: 10vh;
+    background: #6C63FF;
+    padding: 12px;
+    text-align: center;
+}
+
+.links a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.links a:hover {
+    color: #FF6584;
+}
+
+.pesquisa {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.pesquisa h2 {
+    color: #6C63FF;
+    margin-bottom: 15px;
+}
+
+.pesquisa p {
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: justify;
+    margin-top: 20px;
+}
+
+.imagem-central {
+    max-width: 100%;
+    border-radius: 15px;
+    margin: 20px 0;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    max-height: 80vh;
+    max-width: 80vw;
+}
+
+footer {
+    text-align: center;
+    background: #6C63FF;
+    color: white;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #6C63FF;
+    margin: 15px;
+}
+
+.card p {
+    color: #555;
+    margin: 0 15px 20px;
+    font-size: 0.95em;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.forms {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 5%;
+    border: 2px solid #ffffff;
+    background-image: linear-gradient(to right, #ffffff, #6C63FF, #ffffff);
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.rodape {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+#tables td,
+#tables th {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+#tables {
+    font-family: 'Times New Roman', Times, serif;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+#tables thead {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    text-align: left;
+    background-color: #6C63FF;
+    color: white;
+}
+
+#tables tbody>tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+#tables tbody>tr:hover {
+    background-color: #FF6584;
+}
+
+.logos {
+    max-width: 20vw;
+    max-height: 30vh;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    border-radius: 20px;
+}
